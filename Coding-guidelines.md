@@ -23,7 +23,7 @@ This layer dose not exist in this project as it runs in the background.
 
 
 Application:
-From this layer we execute the abstract class in the next layer (domain) with getit and injection, this way we can route automatically the code to run our chosen environment implementation.  
+From this layer we execute the abstract class in the next layer (domain) with getit and injection, this way we can route the code automatically to run our chosen environment implementation of the abstract class.  
 
 
 Domain:
