@@ -19,10 +19,11 @@ The code is based on DDD (Domain-Driven Design) principles, you can learn it fro
 
 Presentation:
 Will show the user interface.
+This layer dose not exist in this project as it runs in the background.
 
 
 Application:
-Will contain BLoCs and UseCases.
+From this layer we execute the abstract class in the next layer (domain) with getit and injection, this way we can route automatically the code to run our chosen environment implementation.  
 
 
 Domain:
