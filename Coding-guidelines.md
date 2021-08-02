@@ -6,6 +6,12 @@ All you need to do is to **not leave behind any warnings** on your code.
 
 ## Architecture
 
+This is the structure of the code 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/9304740/127879736-0b9de144-aa23-49bc-84b4-39b26e6f8bc0.png" width="250">
+</p>
+
 The code is based on DDD (Domain-Driven Design) principles, you can learn it from [here](https://www.youtube.com/watch?v=RMiN59x3uH0&list=PLB6lc7nQ1n4iS5p-IezFFgqP6YvAJy84U).
 
 **Architecture diagram:**
@@ -32,3 +38,4 @@ Only place that contains the business logic, will not be dependent on the other 
 
 Infrastructure:
 Data that is stored and API are placed here, only place in the code that will have try catch exceptions!.
+
