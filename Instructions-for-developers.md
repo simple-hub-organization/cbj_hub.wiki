@@ -5,12 +5,11 @@ Run
 
 `dart run build_runner watch --delete-conflicting-outputs --use-polling-watcher`
 
-If it does not work execute the following and than the command above again
+If it does not work execute the following and then the command above again
 
 
-`dart clean`
-`dart cache repair`
-`dart get`
+`dart pub cache repair`
+`dart pub get`
 `dart run build_runner clean`
 
 and you can start coding.
