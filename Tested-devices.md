@@ -25,3 +25,17 @@ Lifx White:
 Philips Hue
 * [PhilipsHue E26](https://www.philips-hue.com/en-us/p/hue-white-a19---e26-smart-bulb---75-w/046677563004)
 
+
+Tasmota:
+* Tasmota LED
+* Tasmota Switch
+
+
+Yeelight:
+* [Yeelight 1se (color)](https://en.yeelight.com/product/smart-led-bulb-1se-color/)
+
+Google:
+* Xiaomi mibox (Android TV)
+
+HP:
+* Printers
